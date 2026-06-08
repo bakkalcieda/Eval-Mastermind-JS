@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src ="script/script.js"></script>
+</head>
+<body>  
+    <h1>Mastermind</h1>
+
+    <p id="nbCoups">Tentatives restantes : 10</p>
+    <p id="timer"></p>
+    <p id="message"></p>
+
+    <div id="zone-formes">
+        <button class="forme" id="rouge"></button>
+        <button class="forme" id="vert"></button>
+        <button class="forme" id="bleu"></button>
+        <button class="forme" id="jaune"></button>
+    </div>
+
+    <div id="zone-proposition">
+        <div class="case-prop" id="case-0"></div>
+        <div class="case-prop" id="case-1"></div>
+        <div class="case-prop" id="case-2"></div>
+        <div class="case-prop" id="case-3"></div>
+    </div>
+
+    <button id="btn-valider">Valider</button>
+    <button id="btn-reset">Recommencer</button>
+
+    <h3>Historique des essais :</h3>
+    <div id="historique"></div>
+
+    
+</body>
+</html>
